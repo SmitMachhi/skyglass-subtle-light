@@ -1,26 +1,40 @@
 # Skyglass Subtle Light
 
-I wanted a light version of [Skyglass Subtle](https://t3themes.com/themes/skyglass-subtle/) for T3 Code.
+Light mode remix of [Skyglass Subtle](https://t3themes.com/themes/skyglass-subtle/) for T3 Code.
 
-You get warm off-white surfaces (`#f6f5f0`) and light frosted glass instead of the dark chrome, while the dithered sky art fades into the background and drifts at a third of the original speed. Replies cap at `66ch` with `1.58` line height, and tool-call rows sit softer than prose.
+- Canvas uses warm off-white (`#f6f5f0`).
+- Composer and popups use light frosted glass.
+- Sky-blue dither fades into the canvas at a third of the original speed.
+- Prose caps at `66ch` with `1.58` line height.
 
 ## Install
 
 1. Download [skyglass-subtle-light.json](https://raw.githubusercontent.com/SmitMachhi/skyglass-subtle-light/main/skyglass-subtle-light.json).
-2. In T3 Code, open Settings > Themes > Import theme and choose the file.
-3. Set appearance to Light.
+2. Open T3 Code.
+3. Go to Settings > Themes > Import theme.
+4. Select `skyglass-subtle-light.json`.
+5. Set appearance to Light.
 
-## Google Sans on Windows
+## Fonts
 
-I mapped `Google Sans` to headings, `Google Sans Text` to prose, `Google Sans Flex` to UI controls, and `Google Sans Code` to code. Without those fonts, T3 Code uses your system fonts.
+The theme maps four Google Sans families:
 
-Run this on Windows to install all 26 files for your account:
+- Headings: `Google Sans`
+- Prose: `Google Sans Text`
+- Controls: `Google Sans Flex`
+- Code: `Google Sans Code`
+
+Without them, T3 Code uses system UI and monospace defaults.
+
+### Windows install
+
+Run this command to install all 26 font files:
 
 ```powershell
 node scripts/install-google-sans-windows.js
 ```
 
-Google Fonts ships a `STAT` table inside these static files that breaks weight grouping in Windows DirectWrite. The script drops that table before registering the fonts in `HKCU`.
+Static Google Fonts files include a `STAT` table that breaks weight grouping in Windows DirectWrite. The script strips that table and registers the fonts in `HKCU`.
 
 ## Credits
 
